@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">IMCApp</string>
+    <string name="tituloAplicacion">Calculadora de IMC</string>
+    <string name="btnCalcularText">Calcular IMC</string>
+    <string name="etPeso">Introduzca su peso (kg)</string>
+    <string name="etAltura">Introduzca su altura (m)</string>
+    <string name="tvIMC">Su IMC es de %.2f kg/m2, lo que lo clasifica como (%s)</string>
+
+
+
+</resources>
